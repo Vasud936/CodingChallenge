@@ -15,4 +15,5 @@ class Solution:
 
             else:
                 nums[mid], nums[high] = nums[high], nums[mid]
-                high -= 1
+                high -= 1 
+                
